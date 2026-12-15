@@ -1,1 +1,1 @@
-# ml-foundations_lab
+# ml-foundations-lab
